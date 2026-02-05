@@ -347,7 +347,7 @@ html_code = f"""
         "Really really sure?", 
         "Think about it baby...", 
         "Please Sabrina...", 
-        "Confirm No"
+        "I'd rather be Stokely's Valentine"
     ];
     
     let textIndex = 0;
